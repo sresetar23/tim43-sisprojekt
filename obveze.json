@@ -1,0 +1,130 @@
+{
+	"obveze":[
+{
+  "id": 1,
+  "kategorija": "Upravljanje rizicima",
+  "naziv": "Politike analize rizika i sigurnosti informacijskih sustava",
+  "opis": "Subjekt mora imati uspostavljene i dokumentirane politike kojima analizira rizike za svoje informacijske sustave i određuje mjere njihove sigurnosti.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 1.; Uredba, NN 135/2024, Prilog II., mjera 3.",
+  "prijedlozi_dokaza": ["dokument procjene rizika", "plan postupanja s rizicima", "politika sigurnosti informacijskih sustava", "zapisnik odobrenja politike od strane uprave"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 2,
+  "kategorija": "Postupanje u slučaju incidenta",
+  "naziv": "Postupanje s incidentima, uključujući njihovo praćenje, evidentiranje i prijavljivanje",
+  "opis": "Subjekt mora pratiti, evidentirati, prijaviti te poduzeti potrebne korake za rješavanje incidenata unutar svojih informacijskih sustava.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 2.; Uredba, NN 135/2024, Prilog II., mjera 11.",
+  "prijedlozi_dokaza": ["dokument s postupkom rješavanja incidenata", "dokument s evidencijom incidenata", "snimka zaslona nadzorne ploče", "plan odgovora na incidente", "predložak ranog upozorenja"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 3,
+  "kategorija": "Kontinuitet poslovanja",
+  "naziv": "Sigurnosne kopije i oporavak od prekida rada",
+  "opis": "Subjekt mora osigurati kontinuitet poslovanja, uključujući upravljanje sigurnosnim kopijama i oporavak od nesreća, prekida rada i incidenata.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 3.; Uredba, NN 135/2024, Prilog II., mjera 12., podskupovi 12.4 i 12.5",
+  "prijedlozi_dokaza": ["politika sigurnosnih kopija", "izvještaj testa oporavka", "zapisi o vremenu oporavka", "plan oporavka od katastrofe (DRP)", "plan kontinuiteta poslovanja (BCP)"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 4,
+  "kategorija": "Nadzor nad dobavljačima",
+  "naziv": "Sigurnost lanca opskrbe i upravljanje sigurnosnim rizicima dobavljača",
+  "opis": "Subjekt mora upravljati sigurnosnim rizicima u odnosu s izravnim dobavljačima i pružateljima usluga.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 4.",
+  "prijedlozi_dokaza": ["izvještaj o reviziji dobavljača", "upitnik za dobavljače", "sigurnosne klauzule u ugovorima s dobavljačima"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 5,
+  "kategorija": "Tehničke i organizacijske mjere",
+  "naziv": "Sigurnost u nabavi, razvoju i održavanju",
+  "opis": "Subjekt mora uzeti u obzir sigurnosne aspekte pri nabavi, razvoju i održavanju mrežnih i informacijskih sustava, uključujući otkrivanje i otklanjanje ranjivosti.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 5.",
+  "prijedlozi_dokaza": ["politika sigurnog razvoja i nabave", "izvještaj o skeniranju ranjivosti", "evidencija ažuriranja i zakrpa", "sigurnosni zahtjevi u dokumentaciji za nabavu"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 6,
+  "kategorija": "Tehničke i organizacijske mjere",
+  "naziv": "Politike i postupci za procjenu djelotvornosti mjera upravljanja kibernetičkim sigurnosnim rizicima",
+  "opis": "Subjekt mora imati propisane mjere i politike s kojima se može procijeniti djelotvornost upravljanja kibernetičkim sigurnosnim rizicima.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 6.; Uredba, NN 135/2024, Prilog II., mjera 1., podskup 1.1",
+  "prijedlozi_dokaza": ["izvještaj o internoj provjeri mjera", "dokument o evidenciji procjena", "dokument s propisanim politikama i postupcima"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 7,
+  "kategorija": "Osvještavanje i osposobljavanje",
+  "naziv": "Osposobljavanje o kibernetičkoj sigurnosti i kibernetičkoj higijeni",
+  "opis": "Subjekt mora osvjestiti i osposobiti njegove radnike s principima kibernetičke sigurnosti.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1. točka 7.",
+  "prijedlozi_dokaza": ["dokument o dovršenosti osposobljavanja", "vizualni prikazi o kibernetičkoj sigurnosti (posteri, plakati, ...)", "rezultati phishing simulacije", "link na rezultate osposobljavanja"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 8,
+  "kategorija": "Tehničke i organizacijske mjere",
+  "naziv": "Politike i postupci u pogledu kriptografije i kriptiranja",
+  "opis": "Subjekt mora imati važeće politike i postupke koje definiraju korištenje kriptografije, a prema potrebi i kriptiranja.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 8.; Uredba, NN 135/2024, Prilog II., mjera 10.",
+  "prijedlozi_dokaza": ["dokument s politikama o korištenju kriptografije", "popis osoblja koje ima ovlast kriptiranja podataka", "popis korištenih kriptografskih rješenja"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 9,
+  "kategorija": "Tehničke i organizacijske mjere",
+  "naziv": "Sigurnost ljudskih resursa, kontrola pristupa i upravljanje IT imovinom",
+  "opis": "Subjekt mora osigurati sigurnost u odnosu na zaposlenike, urediti tko smije pristupati sustavima te voditi i redovito ažurirati popis programske i sklopovske imovine.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 9.; Uredba, NN 135/2024, Prilog II., mjere 2. i 4.",
+  "prijedlozi_dokaza": ["inventar kritične programske i sklopovske imovine", "politika upravljanja imovinom", "politika kontrole pristupa", "popis korisničkih prava"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 10,
+  "kategorija": "Tehničke i organizacijske mjere",
+  "naziv": "Korištenje višefaktorske provjere autentičnosti",
+  "opis": "Subjekt mora koristiti višefaktorske provjere autentičnosti te zaštititi glasovne, video i tekstualne komunikacije unutar subjekta te sigurne komunikacijske sustave u hitnim slučajevima, prema potrebi.",
+  "izvor": "Zakon, NN 14/2024, čl. 30., st. 1., točka 10.",
+  "prijedlozi_dokaza": ["snimka zaslona postavljene višefaktorske autentičnosti", "popis odgovornih osoba za zaštitu", "konfiguracija MFA politike"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 11,
+  "kategorija": "Upravljanje i rukovođenje",
+  "naziv": "Samoprocjena kibernetičke sigurnosti",
+  "opis": "Važni subjekti dužni su provoditi samoprocjene kibernetičke sigurnosti, te postoji mogućnost koristiti vanjskog davatelja takve usluge.",
+  "izvor": "Zakon, NN 14/2024, čl. 35., st. 1. i 2.; Uredba, NN 135/2024, čl. 51., st. 2.; čl. 55., st. 3. do 5.",
+  "prijedlozi_dokaza": ["dokument o samoprocjeni kibernetičke sigurnosti", "snimka zaslona rezultata samoprocjene", "plan daljnjeg postupanja"],
+  "interval_pregleda_mjeseci": 24
+},
+{
+  "id": 12,
+  "kategorija": "Postupanje u slučaju incidenta",
+  "naziv": "Prijava incidenata nadležnim institucijama",
+  "opis": "Subjekt je dužan prijaviti CSIRT-u bilo koji incident koji ima znatan učinak na dostupnost, cjelovitost, povjerljivost, autentičnost podataka i način pružanja usluga. Rano upozorenje u 24 sata (čl. 66.), početna obavijest u 72 sata (čl. 67.), završno izvješće u 30 dana (čl. 70.)",
+  "izvor": "Zakon, NN 14/2024, čl. 37., st. 1.; Uredba, NN 135/2024, čl. 64. do 71.",
+  "prijedlozi_dokaza": ["dokument o incidentu", "prijava poslana nadležnoj instituciji", "predložak ranog upozorenja", "završno izvješće o incidentu"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 13,
+  "kategorija": "Postupanje u slučaju incidenta",
+  "naziv": "Obavještavanje primatelja usluga",
+  "opis": "Ključni i važni subjekti dužni su obavijestiti primatelje svojih usluga o značajnim incidentima na koje bi takav incident mogao utjecati. Obavijest primateljima usluga najkasnije u 72 sata od saznanja za značajan incident (čl. 85., st. 1.)",
+  "izvor": "Zakon, NN 14/2024, čl. 38., st. 1.; Uredba, NN 135/2024, čl. 85.; čl. 86.",
+  "prijedlozi_dokaza": ["dokument o incidentu", "predložak obavijesti primateljima usluga", "dokaz o slanju obavijesti"],
+  "interval_pregleda_mjeseci": 12
+},
+{
+  "id": 14,
+  "kategorija": "Upravljanje i rukovođenje",
+  "naziv": "Odgovornost upravljačkog tijela za upravljanje kibernetičkim sigurnosnim rizicima",
+  "opis": "Članovi upravljačkih tijela odgovorni su za odobravanje mjera upravljanja kibernetičkim sigurnosnim rizicima, kontrolu njihove provedbe te osiguravanje odgovarajućeg osposobljavanja.",
+  "izvor": "Zakon, NN 14/2024, čl. 29., st. 1. - 3.; Uredba, NN 135/2024, Prilog II., mjera 1., podskupovi 1.1 i 1.2",
+  "prijedlozi_dokaza": ["zapisnik o odobrenju sigurnosnih mjera", "dokumentirana raspodjela odgovornosti", "izvještaji o stanju kibernetičke sigurnosti"],
+  "interval_pregleda_mjeseci": 12
+}
+	]
+}

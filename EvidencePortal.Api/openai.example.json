@@ -1,0 +1,12 @@
+{
+  "OpenAI": {
+    "ApiKey": "",
+    "Model": "gpt-4o-mini",
+    "Enabled": true,
+    "BaseUrl": "https://api.openai.com/v1",
+    "TimeoutSeconds": 90,
+    "MaxTextChars": 20000,
+    "MaxAttachmentSizeMb": 10,
+    "SendFiles": true
+  }
+}

@@ -1,0 +1,94 @@
+@base = http://localhost:5027
+
+### 1) Registracija tvrtke (postavlja kolačić za prijavu)
+POST {{base}}/api/auth/register
+Content-Type: application/json
+
+{ "companyName": "Primjer d.o.o.", "oib": "12345678903", "password": "lozinka123" }
+
+### 1b) Prijava postojeće tvrtke (OIB + lozinka)
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "oib": "12345678903", "password": "lozinka123" }
+
+### Prijavljena tvrtka
+GET {{base}}/api/auth/me
+
+### Nadzorna ploča (kartice + tablica po kategorijama)
+GET {{base}}/api/dashboard
+
+### Dropdown: obveze
+GET {{base}}/api/obligations
+
+### Obveze jedne kategorije / s određenim statusom
+GET {{base}}/api/obligations?categoryId=2&status=Missing
+
+### Detalji obveze (prijedlozi + priloženi dokazi)
+GET {{base}}/api/obligations/2
+
+### Dropdown: vrste dokaza
+GET {{base}}/api/evidence-types
+
+### Kategorije
+GET {{base}}/api/categories
+
+### Svi dokazi prijavljene tvrtke
+GET {{base}}/api/evidence
+
+### Dodaj dokaz – poveznica
+POST {{base}}/api/evidence
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="obligationId"
+
+2
+--boundary
+Content-Disposition: form-data; name="evidenceTypeId"
+
+4
+--boundary
+Content-Disposition: form-data; name="responsiblePerson"
+
+Ime Prezime
+--boundary
+Content-Disposition: form-data; name="url"
+
+https://ticketing.example.com/board
+--boundary--
+
+### Dodaj dokaz – atestacijska bilješka
+POST {{base}}/api/evidence
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="obligationId"
+
+7
+--boundary
+Content-Disposition: form-data; name="evidenceTypeId"
+
+5
+--boundary
+Content-Disposition: form-data; name="responsiblePerson"
+
+Ime Prezime
+--boundary
+Content-Disposition: form-data; name="date"
+
+2026-11-01
+--boundary
+Content-Disposition: form-data; name="text"
+
+Provedena godišnja obuka za sve zaposlenike.
+--boundary--
+
+### Izvoz za reviziju (ZIP)
+POST {{base}}/api/export
+Content-Type: application/json
+
+{ "obligationIds": [1, 2, 7] }
+
+### Odjava
+POST {{base}}/api/auth/logout
